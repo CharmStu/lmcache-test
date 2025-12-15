@@ -1,0 +1,48 @@
+{
+  "config": {
+    "url": "http://localhost:8000",
+    "model": "/container-data/chenjiezhou/models/llama3-8b",
+    "dataset_path": "squad_dataset2.jsonl",
+    "num_requests": 500,
+    "concurrency": 100,
+    "max_tokens": 512,
+    "sampling_strategy": "random"
+  },
+  "client_metrics": {
+    "total_requests": 500,
+    "successful": 500,
+    "failed": 0,
+    "throughput_qps": 21.17,
+    "latency_avg_s": 3.75,
+    "latency_p50_s": 3.27,
+    "latency_p95_s": 7.07,
+    "latency_p99_s": 10.52,
+    "ttft_avg_ms": 873.91,
+    "ttft_p50_ms": 719.75,
+    "ttft_p95_ms": 2338.25,
+    "tpot_avg_ms": 88.89,
+    "tpot_p50_ms": 92.7,
+    "tpot_p95_ms": 115.07
+  },
+  "server_metrics_cumulative": {
+    "prompt_throughput_tokens_per_s": 4089.97,
+    "generation_throughput_tokens_per_s": 676.47,
+    "prefix_cache_hit_rate_perc": 1.17
+  },
+  "server_metrics_inflight": {
+    "running_reqs_avg": 57.0,
+    "running_reqs_max": 89.0,
+    "waiting_reqs_avg": 15.58,
+    "waiting_reqs_max": 96.0,
+    "kv_cache_usage_perc_avg": 72.98,
+    "kv_cache_usage_perc_max": 99.24
+  },
+  "resource_stats": {
+    "cpu_avg_perc": 1.52,
+    "cpu_max_perc": 2.5,
+    "mem_avg_gb": 26.86,
+    "mem_max_gb": 26.9,
+    "gpu_avg_perc": 93.38,
+    "gpu_max_perc": 100
+  }
+}
